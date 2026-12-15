@@ -11,7 +11,7 @@ const CONFIG = {
   whatsapp: "918072581829",             // country code + number, no + or spaces
   email: "mariatours@example.com",
   address: "Pampanvilai, Near MJ Hospital, Nagercoil, Kanyakumari District, Tamil Nadu 629201",
-  hours: "Open daily, 6:00 AM to 12:00 PM",
+  hours: "Open daily, 24 hours",
   // Optional: paste the Google Maps "Embed a map" src URL here to show a map on the Contact page
   mapEmbedUrl: ""
 };
