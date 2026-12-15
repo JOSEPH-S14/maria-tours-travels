@@ -6,7 +6,7 @@
 
 const CONFIG = {
   name: "Maria Tours & Travels",
-  phoneDisplay: "+91 8072581829",      // shown on the site
+  phoneDisplay: "+91 9790326986",      // shown on the site
   phoneDial: "+918072581829",           // used for tel: links (no spaces)
   whatsapp: "918072581829",             // country code + number, no + or spaces
   email: "mariatours@example.com",
